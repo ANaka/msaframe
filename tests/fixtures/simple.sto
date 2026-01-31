@@ -1,0 +1,7 @@
+# STOCKHOLM 1.0
+#=GF ID TestMSA
+#=GF DE Test alignment for MSAFrame
+human  MALW--KTGV
+mouse  MSLWGAKTGV
+fish   M-LWGA-TGV
+//
